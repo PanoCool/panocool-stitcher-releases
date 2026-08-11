@@ -1,0 +1,1 @@
+# panocool-stitcher-releases
